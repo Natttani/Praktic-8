@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Каталог товаров</h1>
+        <div class="search-container">
+            <h3>Поиск товара по ID:</h3>
+            <div class="id-search">
+                <input type="number" id="productIdInput" placeholder="Введите ID товара (например, 1)" min="1">
+                <button id="searchByIdBtn">Найти</button>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div id="resultsContainer">
+            <h2 id="resultsTitle">Все товары</h2>
+            <div class="products-grid" id="productsGrid">
+            </div>
+        </div>
+    </main>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
